@@ -14,7 +14,7 @@
 ---
 
 ### 🤖 About me
-Robotics Engineering student at **UET Peshawar**. I build things that move, see and listen: robotic arms controlled by hand tracking, voice assistants, and gesture-based interfaces.
+Robotics Engineering student at **Riphah University**. I build things that move, see and listen: robotic arms controlled by hand tracking, voice assistants, and gesture-based interfaces.
 
 ### 🚀 What I'm building
 - 🦾 **KINESIS**: vision-based robotic arm teleoperation (MediaPipe + inverse kinematics + Three.js)
