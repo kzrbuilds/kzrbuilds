@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,24&height=210&section=header&text=Khizar%20Amin&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Robotics%20•%20Embedded%20Systems%20•%20Computer%20Vision&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Robotics+Engineering+%40+UET+Peshawar;Building+where+hardware+meets+software;Gesture+interfaces+%7C+Robotic+arms+%7C+Voice+AI" alt="typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Robotics+Engineering+%40+Riphah+University;Building+where+hardware+meets+software;Gesture+interfaces+%7C+Robotic+arms+%7C+Voice+AI" alt="typing intro"/>
 
 <br/>
 
